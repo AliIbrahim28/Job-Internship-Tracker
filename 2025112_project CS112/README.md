@@ -87,3 +87,10 @@ CS112_job_tracker_project_GUI/
 ├── FileHandler.h / FileHandler.cpp
 └── CMakeLists.txt
 
+## Screenshots
+<img width="1310" height="807" alt="image" src="https://github.com/user-attachments/assets/e7210a2b-2b1b-4ba0-82ca-2a4d26efd2ee" />
+<img width="1311" height="807" alt="image" src="https://github.com/user-attachments/assets/90005f10-ca3e-4d69-94a4-aef6f6932258" />
+<img width="1312" height="807" alt="image" src="https://github.com/user-attachments/assets/4844bcfb-6976-4f97-8407-92d4802f9f0f" />
+
+
+
