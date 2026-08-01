@@ -70,9 +70,8 @@ MainWindow       → Qt GUI, connects all classes
 
 ---
 
-## Project Structure
+Project Structure
 
-```
 CS112_job_tracker_project_GUI/
 ├── main.cpp
 ├── mainwindow.h / mainwindow.cpp    ← Qt GUI
@@ -87,19 +86,4 @@ CS112_job_tracker_project_GUI/
 ├── reportgenerator.h/.cpp
 ├── FileHandler.h / FileHandler.cpp
 └── CMakeLists.txt
-```
 
----
-
-## Screenshots
-
-| Main Window | Add Application | Report |
-|---|---|---|
-| Table view with all apps | Form dialog with fields | Summary with success rate |
-
----
-
-## Author
-
-CS112 Project — Job & Internship Tracker  
-Built with C++ and Qt6
